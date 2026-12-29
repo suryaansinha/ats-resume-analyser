@@ -1,0 +1,18 @@
+[project]
+name = "ats-resume-analyser-backend"
+version = "0.1.0"
+description = "FastAPI backend for ATS Resume Analyser"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "pydantic-settings",
+    "python-multipart",
+    "pytest",
+    "httpx",
+    "ruff"
+]
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "I"]
