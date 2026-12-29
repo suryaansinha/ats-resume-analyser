@@ -8,6 +8,8 @@ dependencies = [
     "pydantic",
     "pydantic-settings",
     "python-multipart",
+    "pymupdf",
+    "python-docx",
     "pytest",
     "httpx",
     "ruff"
